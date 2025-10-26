@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epistella | Modern Blog</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <a href="/" class="brand-logo">
+                    <img class="brand-logo-image" src="/epistilla-log.png" alt="Epistella Logo">
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active"><i data-lucide="home"></i><span>Home</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i data-lucide="user"></i><span>Profile</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i data-lucide="pencil-line"></i><span>Write</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i data-lucide="mail"></i><span>Contact</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i data-lucide="layout-grid"></i><span>Category</span></a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="search-container">
+                    <!-- <i class="close-search-icon" id="close-search-icon" data-lucide="x"></i> -->
+                    <!-- Why:** On mobile, once the search bar is open, the user needs a way to close it. The magnifying glass is now "inside" the input, so it can't be clicked to close. This `X` icon is the standard, intuitive way to handle this. I also gave all the search elements `id` attributes to make them easier to grab in JavaScript. -->
+                    <i class="search-icon" data-lucide="search"></i>
+                    <input type="search" placeholder="Search..." class="search-input">
+                </div>
+                <div class="user-profile">
+                    <span>A</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="site-main">
+        <div class="container">
+            <!-- Featured Post -->
+            <article class="post-card featured">
+                <div class="post-content">
+                    <p class="post-date">2 day ago</p>
+                    <h1 class="post-title"><a href="#">Why Your App is Still Slow After Optimization?</a></h1>
+                    <p class="post-excerpt">Even with optimized queries, fast APIs, and a CDN, your app may still be slow.</p>
+                </div>
+                <a href="#" class="post-image-link">
+                    <div class="post-image-placeholder">
+                        <span>image</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Main layout with Posts Feed and Sidebar -->
+            <div class="main-layout">
+                <!-- Posts Feed -->
+                <div class="posts-feed" id="posts-feed">
+                    <article class="post-card">
+                        <div class="post-content">
+                             <p class="post-date">4 day ago</p>
+                            <h2 class="post-title"><a href="#">Why Your App is Still Slow After Optimization?</a></h2>
+                            <p class="post-excerpt">Even with optimized queries, fast APIs, and a CDN, your app may still be slow.</p>
+                        </div>
+                        <a href="#" class="post-image-link">
+                            <div class="post-image-placeholder">
+                                <span>image</span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="post-card">
+                        <div class="post-content">
+                             <p class="post-date">6 day ago</p>
+                            <h2 class="post-title"><a href="#">Layer 4 vs Layer 7 Load Balancing Explained</a></h2>
+                            <p class="post-excerpt">A deep dive into the differences between network and application layer load balancing.</p>
+                        </div>
+                        <a href="#" class="post-image-link">
+                            <div class="post-image-placeholder">
+                                <span>image</span>
+                            </div>
+                        </a>
+                    </article>
+                     <article class="post-card">
+                        <div class="post-content">
+                             <p class="post-date">1 week ago</p>
+                            <h2 class="post-title"><a href="#">What is Kernel TLS (kTLS) and Why Offload TLS?</a></h2>
+                            <p class="post-excerpt">Offloading reduces CPU overhead and boosts performance for high-throughput applications.</p>
+                        </div>
+                        <a href="#" class="post-image-link">
+                             <div class="post-image-placeholder">
+                                <span>image</span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="widget">
+                        <h3 class="widget-title">Most Viewed</h3>
+                        <div class="widget-content">
+                            <div class="small-post-card">
+                                <div class="small-post-content">
+                                    <h4 class="small-post-title"><a href="#">Why Your App is Still Slow After Optimization?</a></h4>
+                                    <p class="small-post-excerpt">Even with optimized queries, fast APIs, and a CDN...</p>
+                                </div>
+                                <a href="#" class="small-post-image-link">
+                                    <div class="small-post-image-placeholder"><span>image</span></div>
+                                </a>
+                            </div>
+                            <div class="small-post-card">
+                                <div class="small-post-content">
+                                    <h4 class="small-post-title"><a href="#">Understanding WebSockets in Modern Web Apps</a></h4>
+                                    <p class="small-post-excerpt">Real-time communication made easy and efficient...</p>
+                                </div>
+                                <a href="#" class="small-post-image-link">
+                                    <div class="small-post-image-placeholder"><span>image</span></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="load-more-btn">Load More</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Link to the JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
